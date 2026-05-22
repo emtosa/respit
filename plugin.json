@@ -1,0 +1,21 @@
+{
+  "name": "respit",
+  "description": "Personal Copilot CLI plugin — personal productivity and work-life harmony skills",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tosa Ojiru",
+    "url": "https://github.com/emtosa"
+  },
+  "repository": "https://github.com/emtosa/respit",
+  "homepage": "https://github.com/emtosa/respit",
+  "license": "MIT",
+  "keywords": ["respit", "copilot", "personal", "skills"],
+  "skills": [
+    "skills/energy-check",
+    "skills/ideas",
+    "skills/personal-retro",
+    "skills/project-health",
+    "skills/scope-brake"
+  ],
+  "hooks": "hooks.json"
+}
