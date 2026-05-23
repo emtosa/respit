@@ -1,34 +1,12 @@
 {
   "version": 1,
   "hooks": {
-    "agentStop": [
-      {
-        "type": "command",
-        "bash": "./scripts/check-git-cleanliness.sh warn-dirty",
-        "cwd": ".",
-        "timeoutSec": 10
-      }
-    ],
     "sessionEnd": [
-      {
-        "type": "command",
-        "bash": "./scripts/check-git-cleanliness.sh return-default-branch",
-        "cwd": ".",
-        "timeoutSec": 10
-      },
       {
         "type": "command",
         "bash": "if [ \"$(gh repo view --json name -q .name 2>/dev/null)\" = \"respit\" ]; then echo 'What did you make today?'; fi; exit 0",
         "cwd": ".",
         "timeoutSec": 15
-      }
-    ],
-    "preToolUse": [
-      {
-        "type": "command",
-        "bash": "./scripts/check-git-cleanliness.sh guard-push",
-        "cwd": ".",
-        "timeoutSec": 10
       }
     ]
   }
